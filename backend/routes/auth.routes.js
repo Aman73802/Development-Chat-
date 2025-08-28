@@ -5,11 +5,11 @@ const router = express.Router();
 
 
 
-router.get("/api/auth/signup", signup);
+router.post("/signup", signup);
 
-router.get("/api/auth/login", login);
+router.post("/login", login);
 
-router.get("/api/auth/logout", logout);
+router.post("/logout", logout);
 
 export default router;
 
